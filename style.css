@@ -1,0 +1,28 @@
+/* Общий стиль сайта. Подключается на каждой странице одной строкой:
+   <link rel="stylesheet" href="style.css">                          */
+:root{
+  --primary:#2457d6;   /* основной цвет: шапка, ссылки, кнопки */
+  --bg:#f4f7fc;        /* фон страницы */
+  --card:#ffffff;      /* фон блоков */
+  --text:#18212f;      /* цвет текста */
+  --muted:#5f6b7a;     /* второстепенный текст */
+  --line:#dde6f0;      /* рамки */
+}
+*{box-sizing:border-box}
+body{margin:0; font-family:"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--text); background:var(--bg); line-height:1.6;}
+header{background:var(--primary); color:#fff; padding:20px 18px;}
+header h1{margin:0 auto; max-width:1000px; font-size:28px;}
+nav{max-width:1000px; margin:12px auto 0; display:flex; gap:8px; flex-wrap:wrap;}
+nav a{color:#fff; text-decoration:none; padding:6px 12px;
+  border-radius:10px; background:rgba(255,255,255,.15);}
+nav a.current{background:#fff; color:var(--primary); font-weight:700;}
+main{max-width:1000px; margin:0 auto; padding:20px 18px;}
+section{background:var(--card); border:1px solid var(--line);
+  border-radius:16px; padding:18px; margin-bottom:16px;}
+img{max-width:100%; height:auto; border-radius:12px;}
+figure{margin:0 0 12px;}
+figcaption{color:var(--muted); font-size:14px;}
+table{width:100%; border-collapse:collapse;}
+th,td{border:1px solid var(--line); padding:6px 10px; text-align:left;}
+footer{text-align:center; color:var(--muted); font-size:14px; padding:20px;}
